@@ -1,5 +1,7 @@
-# Home
+# FunkinFF
 Welcome to the FunkinFF wiki!
+
+This app aims to ease charting for Partypacker and enable more people to share music on it.
 
 ## Quick read
 ### Jump to sections:
