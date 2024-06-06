@@ -8,7 +8,7 @@ Welcome to the FunkinFF wiki!
 ## Downloads
 
 - Download "Friday Night Funkin'" from its [itch.io](https://ninja-muffin24.itch.io/funkin)
-- Place it somewhere
+- Place it somewhere extracted
 - Download this app
 
 ## Download charts
